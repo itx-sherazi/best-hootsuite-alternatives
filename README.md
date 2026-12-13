@@ -90,6 +90,7 @@ Leverage AI, content recycling, and bulk workflows to save time.
 | **SocialPilot** | Bulk / Agency | [socialpilot.co](https://socialpilot.co) | Client management and bulk scheduling features. |
 | **MeetEdgar** | Automation | [meetedgar.com](https://meetedgar.com) | The original evergreen content recycler. |
 | **FeedHive** | AI Performance | [feedhive.com](https://feedhive.com) | AI formatting, hashtag generation, and recycling. |
+| **Lead Scorer** | B2B LinkedIn content | [lead-scorer.com](https://lead-scorer.com/) | Use an MCP-connected assistant to organize an editorial backlog and draft and schedule LinkedIn posts after approval (early access). |
 | **ContentStudio** | AI Content | [contentstudio.io](https://contentstudio.io) | Discover content and schedule with AI helpers. |
 | **SocialBu** | Automation | [socialbu.com](https://socialbu.com) | Advanced automation rules and dynamic content. |
 | **RecurPost** | Recurring Libraries | [recurpost.com](https://recurpost.com) | Keep your best content in circulation. |
