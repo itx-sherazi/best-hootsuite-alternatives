@@ -123,6 +123,7 @@ Community-driven projects for those who prefer self-hosted or open-code solution
 | Tool | Best For | Website | Notes/Highlights |
 |------|-----------|---------|-------------------|
 | **Mixpost** | Self-Hosted Management | [mixpost.app](https://mixpost.app) | A modern open-source social media management tool. |
+| **X MCP** | X Post Automation | [cancelyoursaas.com](https://cancelyoursaas.com/mcp/x-mcp) | MIT-licensed MCP server that finds top X posts and reply opportunities, then drafts, schedules and posts through a Chrome extension in your own logged-in browser. |
 
 > _Know of an open-source alternative? [Submit a PR!](CONTRIBUTING.md)_
 
