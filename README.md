@@ -95,6 +95,7 @@ Leverage AI, content recycling, and bulk workflows to save time.
 | **RecurPost** | Recurring Libraries | [recurpost.com](https://recurpost.com) | Keep your best content in circulation. |
 | **Missinglettr** | Drip Campaigns | [missinglettr.com](https://missinglettr.com) | Auto-turn blog posts into year-long campaigns. |
 | **Nuelink** | Social Automation | [nuelink.com](https://nuelink.com) | Automates posts from e-commerce shops/blogs. |
+| **Overdrive Lab Agent** | AI-assisted social publishing | [overdrivelab.com/agents](https://overdrivelab.com/agents) | Teams draft posts for each channel, review them, and schedule approved posts from compatible AI apps through a hosted MCP connector. The plan costs $24.99 USD per brand per month after a seven-day trial that requires a card. |
 | **StoryChief** | Multi-Channel | [storychief.io](https://storychief.io) | Publish to social, CMS, and employee advocates. |
 | **SocialChamp** | Multi-Platform | [socialchamp.io](https://www.socialchamp.io) | Bulk upload and sentiment analysis. |
 
