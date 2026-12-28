@@ -65,6 +65,7 @@ Tools optimized for visual calendars, specific platforms, or streamlined posting
 | Tool | Best For | Website | Notes/Highlights |
 |------|-----------|---------|-------------------|
 | **Buffer** | Creators / Small Brands | [buffer.com](https://buffer.com) | Simple scheduling, analytics, and start pages. |
+| **SchedulePost** | Short-Form Creators & Teams | [schedulepost.fulinlabs.com](https://schedulepost.fulinlabs.com) | TikTok, Reels & Shorts scheduling; free plan (3 channels, 30 posts/mo, API & MCP) with clear [auto-publish vs notification tracking](https://fulinlabs.com/blog/auto-publish-vs-notification-reels-schedulers-2026/). |
 | **Later** | Instagram / Visuals | [later.com](https://later.com) | Best visual content calendar & link-in-bio tools. |
 | **Planable** | Collaboration | [planable.io](https://planable.io) | "Google Docs" style collaboration for social posts. |
 | **Tailwind** | Pinterest / Instagram | [tailwindapp.com](https://www.tailwindapp.com) | Specialized scheduling and design creation. |
